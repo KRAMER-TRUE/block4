@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class Exception2 {
+    public void exceptionDemo() {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter an integer: ");
+        String input = scanner.next();
+
+        try {
+            int divisor = Integer.parseInt(input);
+            System.out.println(2 / divisor);
+        } catch (Exception exception) {
+            System.out.println(exception.getMessage());
+        } catch (NumberFormatException exception) {
+            System.out.println("Input is not an integer");
+        } catch (ArithmeticException exception) {
+            System.out.println("Attempted division by zero");
+        }
+    }
+}
